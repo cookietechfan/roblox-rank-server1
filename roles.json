@@ -1,0 +1,8 @@
+{
+  "Guest": 0,
+  "Member": 1,
+  "Helper": 100,
+  "Moderator": 150,
+  "Admin": 200,
+  "Owner": 255
+}
